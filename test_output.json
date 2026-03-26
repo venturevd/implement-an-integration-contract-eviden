@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "integration_id": "test_integ",
+    "run_id": "test_run",
+    "collected_at": "2026-03-26T06:07:20Z",
+    "commit_sha": null
+  },
+  "evidence": {
+    "smoke_test": {
+      "status": "passed",
+      "tests": 10
+    }
+  }
+}

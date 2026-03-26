@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "integration_id": "test_integration",
+    "run_id": "test_run_001",
+    "collected_at": "2026-03-26T06:05:09Z",
+    "commit_sha": "abc123"
+  },
+  "evidence": {
+    "smoke_test": {
+      "status": "passed",
+      "tests": 10
+    },
+    "gap_validation": {
+      "gaps": [],
+      "compliance": 100
+    },
+    "contract_lint": {
+      "violations": 0,
+      "passed": 50
+    },
+    "replay": {
+      "diff_size": 0,
+      "matches": true
+    },
+    "ledger": {
+      "entries": 100,
+      "errors": 0
+    }
+  }
+}
